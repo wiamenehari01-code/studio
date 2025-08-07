@@ -9,7 +9,7 @@ export default function DashboardLayout({
   return (
     <SidebarProvider>
       <div className="bg-background min-h-screen">
-        <Sidebar variant="sidebar" collapsible="icon">
+        <Sidebar side="right" variant="floating" collapsible="icon">
           <AppSidebar />
         </Sidebar>
         <SidebarInset>
