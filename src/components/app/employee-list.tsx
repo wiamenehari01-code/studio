@@ -46,7 +46,7 @@ export function EmployeeList({ employees }: EmployeeListProps) {
         </TableHeader>
         <TableBody>
           {employees.map((employee) => (
-            <TableRow key={employee.id} className="cursor-pointer">
+            <TableRow key={employee.id}>
               <TableCell>
                 <Link href={`/employees/${employee.id}`} className="block hover:underline">
                     <div className="font-medium">{employee.name}</div>

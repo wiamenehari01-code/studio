@@ -27,16 +27,16 @@ export function AppSidebar() {
       <SidebarContent>
         <SidebarMenu>
           <SidebarMenuItem>
-            <Link href="/dashboard" legacyBehavior passHref>
+            <Link href="/dashboard" passHref>
               <SidebarMenuButton
                 asChild
                 isActive={pathname.startsWith('/dashboard') || pathname.startsWith('/employees')}
                 tooltip={{children: 'Employés'}}
               >
-                <a>
+                <span>
                     <Users />
                     <span>Employés</span>
-                </a>
+                </span>
               </SidebarMenuButton>
             </Link>
           </SidebarMenuItem>
