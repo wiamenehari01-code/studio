@@ -10,7 +10,6 @@ import {
   SidebarMenuItem,
   SidebarMenuButton,
 } from '@/components/ui/sidebar';
-import { cn } from '@/lib/utils';
 
 export function AppSidebar() {
   const pathname = usePathname();
@@ -18,11 +17,11 @@ export function AppSidebar() {
   return (
     <>
       <SidebarHeader>
-        <div className="flex items-center gap-2 p-2">
-            <div className="p-2 rounded-lg bg-primary/20 text-primary">
+        <div className="flex items-center gap-3 p-2">
+            <div className="p-2 rounded-lg bg-sidebar-primary text-sidebar-primary-foreground">
                 <Building2 className="h-6 w-6" />
             </div>
-            <span className="text-xl font-semibold">Gérez Facile</span>
+            <span className="text-xl font-semibold text-sidebar-foreground">Gérez Facile</span>
         </div>
       </SidebarHeader>
       <SidebarContent>
